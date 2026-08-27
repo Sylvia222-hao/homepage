@@ -130,6 +130,7 @@
       'contact.phone': '电话',
       'contact.city': '意向城市',
       'contact.cityV': '北京 / 天津 / 广州 / 深圳 / 上海',
+      'contact.website': '个人主页',
       'contact.resume': '下载简历 PDF',
 
       'footer.note': 'AI 产品方向求职主页 · 纯静态页面，部署于 GitHub Pages'
@@ -258,6 +259,7 @@
       'contact.phone': 'Phone',
       'contact.city': 'Open to',
       'contact.cityV': 'Beijing / Tianjin / Guangzhou / Shenzhen / Shanghai',
+      'contact.website': 'Personal Website',
       'contact.resume': 'Download Resume (PDF)',
 
       'footer.note': 'Job-seeking homepage \u2014 AI Product \u00B7 static site, deployed on GitHub Pages'

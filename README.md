@@ -23,7 +23,7 @@ AI 产品方向的求职个人主页，中英双语单页长页，创意活力�
 index.html        页面结构（中英双语节点，默认中文）
 css/style.css     样式（设计变量 / 布局 / 响应式 / 动效）
 js/app.js         双语词典与切换、移动端导航、滚动高亮、浮现动画
-assets/photo.png  头像照片
+assets/photo.jpg  头像照片
 assets/resume.pdf 简历 PDF（下载简历按钮指向此文件）
 README.md         本文档
 ```
@@ -56,6 +56,6 @@ git push -u origin main
 ## 后续更新方法
 
 - 改文字：直接编辑 `index.html`（中文默认文案）与 `js/app.js`（`I18N.zh` / `I18N.en` 双语词典）。
-- 换头像：用高清原图替换 `assets/photo.png`（建议竖版、面部居中，圆角裁切会自动处理）。
+- 换头像：用高清原图替换 `assets/photo.jpg`（建议竖版、面部居中，圆角裁切会自动处理）。
 - 换简历：用新 PDF 替换 `assets/resume.pdf`，文件名保持 `resume.pdf` 即可。
 - 更新完 `git add . && git commit -m "update" && git push`，GitHub Pages 约 1 分钟内自动生效。

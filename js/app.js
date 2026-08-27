@@ -19,7 +19,7 @@
       'nav.contact': '联系',
       'nav.resume': '下载简历',
 
-      'hero.photoAlt': '郝馨雨 Sylvia Hao 证件照',
+      'hero.photoAlt': '郝馨雨 Sylvia Hao 的照片',
       'hero.sticker': '✨ AI 产品',
       'hero.eyebrow': '你好，我是',
       'hero.role': 'AI 产品方向实习生',
@@ -148,7 +148,7 @@
       'nav.contact': 'Contact',
       'nav.resume': 'Resume',
 
-      'hero.photoAlt': 'Portrait of Sylvia Hao (郝馨雨)',
+      'hero.photoAlt': 'Photo of Sylvia Hao (郝馨雨)',
       'hero.sticker': '✨ AI Product',
       'hero.eyebrow': "Hi, I'm",
       'hero.role': 'AI Product Intern',
